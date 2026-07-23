@@ -184,8 +184,7 @@ The web interfaces enabled users to easily determine whether a transaction is fr
 
 
 ```bash
-Author: Robins Yadav
-Data Scientist
+Author: Rajdeep Dey
 
 ```
 
@@ -294,9 +293,9 @@ MLflow is used for tracking experiments, logging metrics, parameters, and artifa
 Run this to export as env variables:
 
 ```bash
-export MLFLOW_TRACKING_URI=https://dagshub.com/robinyUArizona/DL-EndToEnd-Project.mlflow
+export MLFLOW_TRACKING_URI=https://dagshub.com/gitcohub/DL-EndToEnd-Project.mlflow
 
-export MLFLOW_TRACKING_USERNAME=robinyUArizona 
+export MLFLOW_TRACKING_USERNAME=gitcohub 
 
 export MLFLOW_TRACKING_PASSWORD=
 ```
@@ -317,7 +316,6 @@ Open-source version control system for Data Science and Machine Learning project
 
 
 ```bash
-Author: Robins Yadav
-Data Scientist
+Author: Rajdeep Dey
 
 ```
